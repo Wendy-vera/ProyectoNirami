@@ -4,6 +4,14 @@ body {
     font-family: 'Poppins', sans-serif;
     background-color: var(--gris);
     color: var(--oscuro);
+    /*Cambios de ayo*/
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    flex: 1;
 }
 
 h1, h2, h3, h4 {
@@ -159,7 +167,7 @@ footer {
     display: flex;
     justify-content: space-around;
     padding: 40px;
-    flex-wrap: wrap;
+
 }
 
 /* =========================
