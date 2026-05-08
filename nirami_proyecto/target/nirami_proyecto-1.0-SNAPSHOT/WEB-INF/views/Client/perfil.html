@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil | NIRAMI</title>
+    <link rel="stylesheet" href="../../assets/css/perfil.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Suez+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div th:replace="~{fragments/header :: header-nirami}"></div>
+
+    <main class="contenedor-principal">
+        <div class="card">
+            <div class="card-banner"></div>
+            
+            <div class="card-header">
+                <img src="../../assets/imagenes/imgPerfil/Avatar.png" alt="Avatar" class="avatar">
+            </div>
+
+            <div class="card-body">
+                <h2 class="card-titulo">Mi Perfil</h2>
+                
+                <div class="info-usuario">
+                    <div class="dato">
+                        <span class="etiqueta">Nombre</span>
+                        <p class="valor">Usuario de Nirami</p>
+                    </div>
+                    <div class="dato">
+                        <span class="etiqueta">Correo Electrónico</span>
+                        <p class="valor">usuario@email.com</p>
+                    </div>
+                </div>
+
+                <div class="perfil-acciones">
+                    <a href="editar.html" class="btn-secondary">Editar Perfil</a>
+                    <a href="login.html" class="btn-close">Cerrar Sesión</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
