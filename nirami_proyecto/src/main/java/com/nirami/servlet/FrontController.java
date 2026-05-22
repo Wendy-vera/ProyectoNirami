@@ -20,7 +20,9 @@ import java.io.IOException;
     "/perfil",
     "/categorias",
     "/carrito",
-    "/producto"
+    "/producto",
+    "/crearProductos",
+    "/perfilVendedor"
 })
 public class FrontController extends HttpServlet {
 
@@ -53,13 +55,15 @@ public class FrontController extends HttpServlet {
         String vista;
 
         switch (uri) {
-            case "/login":    vista = "Client/login";      break;
-            case "/registro": vista = "Client/registro";   break;
-            case "/perfil":   vista = "Client/perfil";     break;
+            case "/registro": vista = "fragments/registro"; break;
+            case "/index": vista = "Client/index"; break;
+            case "/perfil": vista = "Client/perfil"; break;
             case "/categorias": vista = "Client/categorias"; break;
-            case "/carrito":  vista = "Client/carrito";    break;
-            case "/producto": vista = "Client/producto";   break;
-            default:          vista = "Client/index";      break;
+            case "/carrito": vista = "Client/carrito"; break;
+            case "/producto": vista = "Client/producto"; break;
+            case "/crearProductos": vista = "Vendor/crearProductos"; break;
+            case "/perfilVendedor": vista = "Vendor/perfilVendedor"; break;
+            default: vista = "fragments/login"; break;
         }
 
         JakartaServletWebApplication app =
