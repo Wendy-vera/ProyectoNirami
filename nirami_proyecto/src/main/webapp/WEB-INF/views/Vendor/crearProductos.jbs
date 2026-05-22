@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendedor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1>Gestión de Productos</h1>
+  </header>
+
+  <main>
+    <div class="search-row">
+      <span class="search-label">Buscador</span>
+      <div class="search-wrap">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input class="buscar-input" id="buscarInput" type="text" placeholder="Ingrese el nombre del producto">
+      </div>
+      <button class="btn-crear" id="btnCrear">CREAR</button>
+    </div>
+
+    <div class="filtros-row">
+      <button class="filtro-btn active" data-cat="">Todos</button>
+      <button class="filtro-btn filtro-avail">Solo disponibles</button>
+    </div>
+
+    <div id="productoList"></div>
+  </main>
+
+  <div class="modal-overlay" id="productModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">Crear producto</h2>
+      </div>
+      <div class="modal-body">
+
+        <div class="form-row">
+          <div class="form-label">Nombre del producto:</div>
+          <div class="form-field">
+            <input type="text" id="fTitle" placeholder="Ingrese el nombre del producto">
+            <div class="error-msg" id="errTitle"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-label">Descripción </div>
+          <div class="form-field">
+            <textarea id="fDesc" placeholder="Ingrese la descripción del producto"></textarea>
+            <div class="error-msg" id="errDesc"></div>
+          </div>
+        </div>
+      </div>
+      
+        <div class="form-row">
+          <div class="form-label">URL de imagen </div>
+          <div class="form-field">
+            <input type="url" id="fCover" placeholder="https://ejemplo.com/imagen.jpg">
+            <div class="error-msg" id="errCover"></div>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-label">Precio del producto</div>
+          <div class="form-field">
+            <input type="number" id="fPrice" placeholder="1000" min="1000" max="500000">
+            <div class="error-msg" id="errPrice"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-label">Categoría </div>
+          <div class="form-field">
+            <select id="fCategory">
+              <option value="" class="placeholder-option" selected>Seleccione una categoría</option>
+            </select>
+            <div class="error-msg" id="errCategory"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-label">Cantidad disponible </div>
+          <div class="form-field">
+            <input type="number" id="fQty" placeholder="0" min="0" max="100">
+            <div class="error-msg" id="errQty"></div>
+          </div>
+        </div>
+
+      <div class="modal-footer">
+        <button class="btn-confirm" id="modalConfirmBtn">CREAR</button>
+        <button class="btn-cancel"  id="modalCancelBtn">CANCELAR</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
